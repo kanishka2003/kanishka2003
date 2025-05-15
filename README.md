@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @kanishka Rajendran
-- 👀 I’m interested in web development
+- 👀 I’m interested in software development and full stack development
 - 🌱 I’m currently learning javascript and web frameworks
-- 💞️ I’m looking to collaborate on my knowledge to web development based company
+- 💞️ I’m looking to collaborate on my knowledge to software development based company
 - 📫 How to reach me kanishkabe2003@gmail.com
 
 
